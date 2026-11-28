@@ -1,13 +1,13 @@
 <div align="center">
 
 <a href="https://catchtex.app">
-  <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex/main/assets/hero-catchtex.png" alt="CatchTex.app — Local-First AI-Workspace für Desktop & Mobile" width="100%" />
+  <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex.app/main/assets/hero-catchtex.png" alt="CatchTex.app — Local-First AI-Workspace für Desktop & Mobile" width="100%" />
 </a>
 
 <br /><br />
 
 <p>
-  <a href="https://catchtex.app"><img src="https://img.shields.io/badge/Live%20Demo-Ohne%20Login%20starten-10b981?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex Live Demo starten" /></a>
+  <a href="https://catchtex.app"><img src="https://img.shields.io/badge/CatchTex.app-Live%20Demo%20ohne%20Login-10b981?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex.app Live Demo starten" /></a>
   <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/Built%20by-JGREATER%20Lab-0f172a?style=for-the-badge" alt="Built by JGREATER Lab" /></a>
   <a href="https://lokalbeat.jgreaterlab.com"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-06b6d4?style=for-the-badge" alt="LokalBeat" /></a>
 </p>
@@ -24,7 +24,7 @@
 
 ### Sammeln. Merken. Fragen. Machen.
 
-**CatchTex** ist ein **Local-First AI-Workspace** für Links, Notizen, Fotos, PDFs, E-Mails, Sprachmemos und gemeinsame Team-Boards.<br />
+**CatchTex.app** ist ein **Local-First AI-Workspace** für Links, Notizen, Fotos, PDFs, E-Mails, Sprachmemos und gemeinsame Team-Boards.<br />
 Direkt im Browser unter **[catchtex.app](https://catchtex.app)** ohne Konto testbar — als Web-App auf Desktop & Smartphone, ohne App-Store.
 
 </div>
@@ -39,20 +39,20 @@ https://github.com/user-attachments/assets/e57a31ed-f4a0-43ab-a205-67fa260f69b1
 
 ---
 
-## Was an diesem Projekt für Entwickler spannend & neu ist
+## Was an CatchTex.app für Entwickler spannend & neu ist
 
-Viele „AI Notes“-Tools sind dünne Wrapper um eine Chat-Textarea und eine externe Vector-DB. **CatchTex** geht architektonisch bewusst andere Wege — konsequent auf **Single-Deploy-Einfachheit, Zero-Friction-UX und sichere Agent-Interaktion** getrimmt:
+Viele „AI Notes“-Tools sind dünne Wrapper um eine Chat-Textarea und eine externe Vector-DB. **CatchTex.app** geht architektonisch bewusst andere Wege — konsequent auf **Single-Deploy-Einfachheit, Zero-Friction-UX und sichere Agent-Interaktion** getrimmt:
 
 ### 1. Eingebauter MCP-Server (`Model Context Protocol 2025-03-26`)
-CatchTex bringt direkt einen produktiven **MCP-Endpoint (`/api/mcp`)** mit. Entwickler können ihr CatchTex-Archiv nahtlos an **Claude, Cursor oder eigene lokale Agents** anbinden — statt Wissen in einer geschlossenen App einzusperren.
+CatchTex.app bringt direkt einen produktiven **MCP-Endpoint (`/api/mcp`)** mit. Entwickler können ihr CatchTex.app-Archiv nahtlos an **Claude, Cursor oder eigene lokale Agents** anbinden — statt Wissen in einer geschlossenen App einzusperren.
 
 ```json
 {
   "mcpServers": {
-    "catchtex": {
+    "catchtex.app": {
       "url": "https://catchtex.app/api/mcp",
       "headers": {
-        "Authorization": "Bearer <YOUR_CATCHTEX_MCP_TOKEN>"
+        "Authorization": "Bearer <YOUR_CATCHTEX_APP_MCP_TOKEN>"
       }
     }
   }
@@ -73,18 +73,18 @@ Statt Pinecone, Qdrant oder einen separaten Python-Microservice zu betreiben, ve
 - **Schreibende Aktionen** (neue Karten, Änderungen, Erinnerungen, Aufräum-Aktionen, PDF-Reports) werden als **strukturierte, prüfbare Angebote (Offers)** zurückgegeben und erst nach expliziter Nutzer-Bestätigung ausgeführt. Kein stilles Halluzinieren in produktive Daten.
 
 ### 4. Sandboxed On-Demand HTML- & Three.js-3D-Mini-Apps direkt als Karte
-Eine Karte in CatchTex ist nicht nur statischer Text: Tex kann voll funktionsfähige **Single-File HTML/JS-Tools oder interaktive Three.js/WebGL-3D-Szenen** (mit CDN `importmap`) erzeugen und direkt im Fokusboard rendern — vom Finanzrechner über einen Markdown-Editor bis zu kleinen 3D-Simulationen.
+Eine Karte in CatchTex.app ist nicht nur statischer Text: Tex kann voll funktionsfähige **Single-File HTML/JS-Tools oder interaktive Three.js/WebGL-3D-Szenen** (mit CDN `importmap`) erzeugen und direkt im Fokusboard rendern — vom Finanzrechner über einen Markdown-Editor bis zu kleinen 3D-Simulationen.
 - **Zero-Trust Sandbox**: Jede Mini-App läuft in einem isolierten `iframe` ohne Zugriff auf Cookies, Session-Tokens oder `/api/*`.
 - **Schmaler Rückkanal**: Einzige erlaubte Kommunikation mit der Host-App ist ein explizit geprüfter `postMessage`-Event (`{ type: "catchtex:open-card", id }`).
 
 ### 5. Zero-Account Collaborative Team-Boards (`/g/[token]`)
-Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex-Teams funktionieren über **Capability-Links (`/g/[token]`)**, die einfach per WhatsApp oder Chat geteilt werden:
+Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex.app-Teams funktionieren über **Capability-Links (`/g/[token]`)**, die einfach per WhatsApp oder Chat geteilt werden:
 - Gäste können **ohne eigenes Konto** Karten sammeln, Checklisten abhaken, Fotos teilen und im Team-Chat schreiben.
 - Abgesichert über **granulare Per-Board-Quotas** (`cards`, `mediaBytes`, `commentsPerCard`, `texTokensMonth`) — gegen Spam & unkontrollierte KI-Kosten.
 
 ### 6. Local-First PWA & Omnichannel-Capture-Pipeline
 - **Sofort nutzbar ohne Login**: Demo- & Offline-Zustand laufen direkt im Browser (`localStorage` + Service Worker + Web Share Target API + App Badging) und synchronisieren nach Anmeldung revisionsbasiert.
-- **Omnichannel Ingest**: Neben der schnellen `Cmd+K`-Leiste verarbeitet CatchTex Inhalte über **E-Mail-Weiterleitung / Gmail-Sync (`.eml`)**, **WhatsApp Cloud API** (HMAC-Signaturprüfung + Opus-Sprachnotiz-Verarbeitung), **PDF-Extraktion (`pdfjs-dist`)**, **OCR/Vision** für Fotos & Screenshots sowie **YouTube-Transkripte**.
+- **Omnichannel Ingest**: Neben der schnellen `Cmd+K`-Leiste verarbeitet CatchTex.app Inhalte über **E-Mail-Weiterleitung / Gmail-Sync (`.eml`)**, **WhatsApp Cloud API** (HMAC-Signaturprüfung + Opus-Sprachnotiz-Verarbeitung), **PDF-Extraktion (`pdfjs-dist`)**, **OCR/Vision** für Fotos & Screenshots sowie **YouTube-Transkripte**.
 
 ---
 
@@ -94,7 +94,7 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
 
 <div align="center">
   <a href="https://catchtex.app">
-    <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex/main/assets/showcase-workspace.png" alt="CatchTex Fokusboard mit HTML- & 3D-Mini-Apps auf Desktop und Mobile" width="100%" />
+    <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex.app/main/assets/showcase-workspace.png" alt="CatchTex.app Fokusboard mit HTML- & 3D-Mini-Apps auf Desktop und Mobile" width="100%" />
   </a>
 </div>
 
@@ -104,7 +104,7 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
 
 <div align="center">
   <a href="https://catchtex.app">
-    <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex/main/assets/showcase-teams.png" alt="CatchTex Zero-Account Team-Boards im Dark Glass und Light Mode" width="100%" />
+    <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex.app/main/assets/showcase-teams.png" alt="CatchTex.app Zero-Account Team-Boards im Dark Glass und Light Mode" width="100%" />
   </a>
 </div>
 
@@ -113,7 +113,7 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
 ### System-Architektur für Entwickler
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex/main/assets/showcase-architecture.png" alt="CatchTex System-Architektur — Omnichannel Capture, Hybrid RRF, Sandboxed 3D Mini-Apps, MCP & Teams" width="100%" />
+  <img src="https://raw.githubusercontent.com/jgreaterlab/catchtex.app/main/assets/showcase-architecture.png" alt="CatchTex.app System-Architektur — Omnichannel Capture, Hybrid RRF, Sandboxed 3D Mini-Apps, MCP & Teams" width="100%" />
 </div>
 
 ---
@@ -137,7 +137,7 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
 2. Im **Fokusboard** eine interaktive HTML- oder 3D-Mini-App öffnen, die **Team-Boards** ausprobieren oder oben zwischen **Dark & Light Mode** wechseln.
 3. Optional per Browser-Menü als **PWA installieren** — läuft direkt wie eine native App auf Smartphone und Desktop.
 
-> **Hinweis zum Repository:** Dies ist das offizielle Produkt- & Architektur-Showcase von **CatchTex**. Der produktive Quellcode wird privat von **JGREATER Lab** gepflegt. Fragen, Feedback und Ideen sind jederzeit willkommen!
+> **Hinweis zum Repository:** Dies ist das offizielle Produkt- & Architektur-Showcase von **CatchTex.app**. Der produktive Quellcode wird privat von **JGREATER Lab** gepflegt. Fragen, Feedback und Ideen sind jederzeit willkommen!
 
 ---
 
