@@ -9,7 +9,7 @@
 <p>
   <a href="https://catchtex.app"><img src="https://img.shields.io/badge/CatchTex.app-Live%20Demo%20ohne%20Login-10b981?style=for-the-badge&logo=lightning&logoColor=white" alt="CatchTex.app Live Demo starten" /></a>
   <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/Built%20by-JGREATER%20Lab-0f172a?style=for-the-badge" alt="Built by JGREATER Lab" /></a>
-  <a href="https://lokalbeat.jgreaterlab.com"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-06b6d4?style=for-the-badge" alt="LokalBeat" /></a>
+  <a href="https://lokalbeat.jgreaterlab.com/"><img src="https://img.shields.io/badge/LokalBeat-Regional--Radar-06b6d4?style=for-the-badge" alt="LokalBeat" /></a>
 </p>
 
 <p>
@@ -158,6 +158,6 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
   <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Unverbindliches%20Erstgespr%C3%A4ch-anfragen-06b6d4?style=for-the-badge" alt="Erstgespräch anfragen" /></a>
 </p>
 
-<sub>© JGREATER Lab · Ing. Johann Größbacher · Scheibbs, Österreich · <a href="https://catchtex.app">catchtex.app</a> · <a href="https://lokalbeat.jgreaterlab.com">lokalbeat.jgreaterlab.com</a></sub>
+<sub>© JGREATER Lab · Ing. Johann Größbacher · Scheibbs, Österreich · <a href="https://catchtex.app">catchtex.app</a> · <a href="https://lokalbeat.jgreaterlab.com/">lokalbeat.jgreaterlab.com</a></sub>
 
 </div>
