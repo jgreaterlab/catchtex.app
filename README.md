@@ -151,11 +151,11 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
 
 <br /><br />
 
-**Du planst eine eigene KI-Webapp, eine MCP-Integration, einen 3D-Prototyp oder möchtest dein Team im produktiven KI-Coding schulen?**
+**Du möchtest mit modernen KI-Coding-Tools eigene Lösungen bauen — für dich privat oder für dein kleines Unternehmen (KMU)? Hilfe zur Selbsthilfe mit gratis Erstgespräch.**
 
 <p>
   <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab%20besuchen-jgreaterlab.com-dc2626?style=for-the-badge" alt="JGREATER Lab besuchen" /></a>
-  <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Unverbindliches%20Erstgespr%C3%A4ch-anfragen-06b6d4?style=for-the-badge" alt="Erstgespräch anfragen" /></a>
+  <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Gratis%20Erstgespr%C3%A4ch-anfragen-06b6d4?style=for-the-badge" alt="Erstgespräch anfragen" /></a>
 </p>
 
 <sub>© JGREATER Lab · Ing. Johann Größbacher · Scheibbs, Österreich · <a href="https://catchtex.app">catchtex.app</a> · <a href="https://lokalbeat.jgreaterlab.com/">lokalbeat.jgreaterlab.com</a></sub>
