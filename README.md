@@ -146,7 +146,7 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
 <div align="center">
 
 <a href="https://jgreaterlab.com/firmenauftritt/">
-  <img src="https://raw.githubusercontent.com/jgreaterlab/jgreaterlab/main/assets/company-banner-jgreater.png" alt="JGREATER Lab — AI-Native Software Engineering & Product Studio" width="100%" />
+  <img src="https://raw.githubusercontent.com/jgreaterlab/jgreaterlab/main/assets/company-banner-jgreater.png?v=2" alt="JGREATER Lab — AI-Native Software Engineering & Product Studio" width="100%" />
 </a>
 
 <br /><br />
@@ -154,7 +154,7 @@ Kollaboration scheitert im Alltag oft an „Bitte erst registrieren“. CatchTex
 **Du planst eine eigene KI-Webapp, eine MCP-Integration, einen 3D-Prototyp oder möchtest dein Team im produktiven KI-Coding schulen?**
 
 <p>
-  <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab%20besuchen-jgreaterlab.com-10b981?style=for-the-badge" alt="JGREATER Lab besuchen" /></a>
+  <a href="https://jgreaterlab.com/firmenauftritt/"><img src="https://img.shields.io/badge/JGREATER%20Lab%20besuchen-jgreaterlab.com-dc2626?style=for-the-badge" alt="JGREATER Lab besuchen" /></a>
   <a href="https://jgreaterlab.com/firmenauftritt/#kontakt"><img src="https://img.shields.io/badge/Unverbindliches%20Erstgespr%C3%A4ch-anfragen-06b6d4?style=for-the-badge" alt="Erstgespräch anfragen" /></a>
 </p>
 
